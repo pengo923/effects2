@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "crazyfx",
+  "version": "${version}",
+  "name": "CrazyFX",
+  "description": "Crazy Grafik-Effekte (Schwerter-Fächer, Feuerflügel, Engelsflügel mit Spielkarte) per Menü an- und ausschalten. Standardtaste: # (änderbar unter Steuerung)",
+  "authors": ["CrazyFX"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.crazyfx.CrazyFxClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

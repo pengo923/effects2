@@ -1,0 +1,17 @@
+{
+  "key.crazyfx.open_menu": "Open CrazyFX menu",
+  "key.category.crazyfx.main": "CrazyFX",
+  "crazyfx.menu.title": "CrazyFX - Effects",
+  "crazyfx.menu.on": "ON",
+  "crazyfx.menu.off": "OFF",
+  "crazyfx.menu.close": "Close",
+  "crazyfx.menu.all_off": "Turn everything off",
+  "crazyfx.menu.intensity": "Intensity",
+  "crazyfx.menu.intensity.1": "Low",
+  "crazyfx.menu.intensity.2": "Medium",
+  "crazyfx.menu.intensity.3": "High",
+  "crazyfx.menu.hint": "Tip: press F5 to see the effects behind you.",
+  "crazyfx.effect.sword_fan": "Sword Fan",
+  "crazyfx.effect.fire_wings": "Fire Wings",
+  "crazyfx.effect.angel_wings": "Angel Wings + Ace of Spades"
+}

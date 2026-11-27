@@ -1,0 +1,17 @@
+{
+  "key.crazyfx.open_menu": "CrazyFX-Menü öffnen",
+  "key.category.crazyfx.main": "CrazyFX",
+  "crazyfx.menu.title": "CrazyFX - Effekte",
+  "crazyfx.menu.on": "AN",
+  "crazyfx.menu.off": "AUS",
+  "crazyfx.menu.close": "Schließen",
+  "crazyfx.menu.all_off": "Alles ausschalten",
+  "crazyfx.menu.intensity": "Intensität",
+  "crazyfx.menu.intensity.1": "Niedrig",
+  "crazyfx.menu.intensity.2": "Mittel",
+  "crazyfx.menu.intensity.3": "Hoch",
+  "crazyfx.menu.hint": "Tipp: Mit F5 siehst du die Effekte hinter dir.",
+  "crazyfx.effect.sword_fan": "Schwerter-Fächer",
+  "crazyfx.effect.fire_wings": "Feuerflügel",
+  "crazyfx.effect.angel_wings": "Engelsflügel + Pik-Ass"
+}
